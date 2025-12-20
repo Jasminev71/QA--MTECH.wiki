@@ -1,6 +1,6 @@
+<details>
 
----
-### **BUG-001 — OneWalmart.com: Duplicate Search Bars Displayed**
+<summary><strong>BUG-001 — [OneWalmart.com]: Duplicate Search Bars Displayed</strong></summary>
 
 **Description:**  
 On the OneWalmart mobile, the search results page displays two visible search bars that both serve the same purpose.
@@ -12,6 +12,7 @@ On the OneWalmart mobile, the search results page displays two visible search ba
 3. Open the main menu and navigate to the top of the page  
 4. Click on the search bar and perform a search  
 5. Observe the results page  
+
 
 
 **Expected Behavior:**  
@@ -26,17 +27,21 @@ The webpage loads with **two search bars**, causing redundancy and possible user
 - Browser: Chrome 140.0.7339.124 (Mobile)
 
 **Category Type:** User Experience, User Interface  
+
 **Priority Level:** Medium  
+
 **Who Is Affected:** Current and past Walmart associates  
 
 
 **Attachments:**  
+![1000002568 (1)](https://github.com/user-attachments/assets/db741721-3dcb-4930-a584-10910ccbf46a)
 
 
 **Created By:** Jasmine Villarreal  
+</details>
 
----
-### **BUG-002 — Celeste Zoo Website: Front Page Text Cut-Off**
+<details>
+<summary><strong>BUG-002 — [Celeste Zoo]: Front Page Text Cut-Off</summary></strong>
 
 **Description:**  
 The opening text block on the Celeste Zoo homepage becomes unreadable at 100% zoom due to noticeable text cut-off.
@@ -59,11 +64,178 @@ The text appears cramped and cuts off on the right side next to the image. Users
 - Version: 141.0.3537.92
 
 **Category Type:** User Experience, User Interface  
+
 **Priority Level:** Very Low  
+
 **Who Is Affected:** Potential adopters  
 
 **Attachments:**  
 
 
 **Created By:** Jasmine Villarreal  
+</details> 
 
+<details>
+
+<summary><strong>BUG-003 — [Microflexinfra]: "Get in Touch" Career Button returns error</summary></strong>
+
+**Description:**  
+The ‘Get in Touch’  button on the Careers page of [MICROFLEXINFRA - Home](http://microflexinfra.com/)  returns a 404 Not Found error when clicked.
+
+**Replication Steps:**  
+1. Navigate to Microflexinfra.com
+
+2. On the top of the homepage, click “Careers.”
+
+3. On the Career page, click on “Get In Touch.”
+
+4. Observe the Service error 404 results. 
+
+
+**Expected Behavior:**  
+The “Get in Touch” button should redirect the user to the correct webpage.
+
+**Actual Behavior:**  
+Users encounter a 404 server error, with no available workaround to access the intended page.
+
+
+**Environment:**  
+- Device: Windows 11 Lenovo
+- Browser: Chrome 143.0.3650.80
+
+**Category Type:** Backend
+
+**Priority Level:** High
+
+**Who Is Affected:** Potential workers and those interested in applying for jobs
+
+**Attachments:**  
+
+https://github.com/user-attachments/assets/d315cd09-58bc-4c72-a0b4-efb7b7d028c6
+
+**Created By:** Jasmine Villarreal  
+</details>
+
+<details>
+<summary><strong>BUG-004 — [Bissu Makeup]: "Get in Touch" Career Button returns error</summary></strong>
+
+**Description:**  
+Some UI elements on the english version of the Bissu Makeup website are still appearing in spanish and creating inconsistency and may confuse english speakers 
+
+**Replication Steps:**  
+1. Navigate to https://www.bissu1.com
+
+2. Ensure that the site is displaying in English
+
+3. Scroll down the homepage and observe the results
+
+4. Scroll back up to shop more on top of the page
+
+5. Observe additional product category titles still being labeled in Spanish
+
+
+**Expected Behavior:**  
+All UI elements should have been translated correctly to english
+
+**Actual Behavior:**  
+Spanish text is sprinkled around the website
+
+
+**Environment:**  
+- Device: Windows 11 Lenovo
+- Browser: Chrome 142.0
+
+**Category Type:** User Experince, User Interface
+
+**Priority Level:** Medium
+
+**Who Is Affected:** English users
+
+**Attachments:**  
+<img width="700" height="350" alt="jira ticket2" src="https://github.com/user-attachments/assets/b568366e-bafd-461f-b93e-cccb1780a72f" />
+
+
+<img width="600" height="300" alt="jt1" src="https://github.com/user-attachments/assets/c1bd40c5-9996-4221-adc6-2c65b70caf0c" />
+
+
+**Created By:** Jasmine Villarreal  
+</details>
+
+<details>
+<summary><strong>BUG-005 — [ThriftBooks.com] Reading rewards spinner remains visible</summary></strong>
+
+**Description:**  
+The reading rewards section at the bottom displays a loading spinner that never finishes loading, and makes the UI appear stuck 
+
+**Replication Steps:**  
+1. Navigate to [ReadingRewards | New & Used Books from ThriftBooks](https://www.thriftbooks.com/readingrewards/)
+
+2. Scroll down towards the bottom of the page
+
+3. Observe the loading spinner
+
+**Expected Behavior:**  
+ReadingReward content should load properly, or an error message should appear 
+
+**Actual Behavior:**  
+Spinner is constant and visible indefinitely, with no content loading properly. 
+
+
+**Environment:**  
+- Device: Windows 11 Lenovo
+- Browser: Chrome Chrome Application Version: 142.0.7444.171
+
+**Category Type:** User Experince, User Interface
+
+**Priority Level:** Medium
+
+**Who Is Affected:** Customers and users who are interested in reading rewards program
+
+**Attachments:**  
+
+https://github.com/user-attachments/assets/c0f2381f-9d55-4a6e-a76f-b51551431755
+
+
+**Created By:** Jasmine Villarreal  
+</details>
+
+<details>
+<summary><strong>BUG-006 — [Penmen Online Store] Unlabeled home button</summary></strong>
+
+**Description:**  
+When the user navigates to the customer login, an unlabeled button is visible on the right of the user login field. Upon further examination, when the button is clicked on it will navigate users back to the homepage.
+
+**Replication Steps:**  
+1. Navigate to [SNHU Retail - Home](https://penmenshop.merchorders.com/index.php)
+
+2. In the top left corner, click Groups dropdown 
+
+3. Select Admin from the list 
+
+4. On the navigated login page, observe the unlabeled button.
+
+**Expected Behavior:**  
+The clickable button should be properly labeled to ensure users are aware of the purpose of the button 
+
+**Actual Behavior:**  
+An unlabeled blue button appears on the login page. When clicked, it redirects users to the homepage without any label.
+
+
+**Environment:**  
+- Device: Windows 11 Lenovo
+- Browser: Chrome Chrome Application Version: 141.0.3537.57
+
+**Category Type:** User Experince, User Interface
+
+**Priority Level:** Low
+
+**Who Is Affected:** Current and potential customers.
+
+**Attachments:**  
+
+<img width="700" height="350" alt="bug in the wild " src="https://github.com/user-attachments/assets/adb02e29-43ad-465c-9336-d5626aaaa2c3" />
+
+
+
+**Created By:** Jasmine Villarreal  
+</details>
