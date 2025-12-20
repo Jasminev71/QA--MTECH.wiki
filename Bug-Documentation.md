@@ -70,6 +70,7 @@ The text appears cramped and cuts off on the right side next to the image. Users
 **Who Is Affected:** Potential adopters  
 
 **Attachments:**  
+<img width="600" height="280" alt="bug in the wild  (1)" src="https://github.com/user-attachments/assets/49e610be-df2f-4605-ab68-7fa2ba543665" />
 
 
 **Created By:** Jasmine Villarreal  
@@ -117,10 +118,10 @@ https://github.com/user-attachments/assets/d315cd09-58bc-4c72-a0b4-efb7b7d028c6
 </details>
 
 <details>
-<summary><strong>BUG-004 — [Bissu Makeup]: "Get in Touch" Career Button returns error</summary></strong>
+<summary><strong>BUG-004 — [Bissu Makeup]:Translated elements staying in Spanish</summary></strong>
 
 **Description:**  
-Some UI elements on the english version of the Bissu Makeup website are still appearing in spanish and creating inconsistency and may confuse english speakers 
+Some UI elements on the English version of the Bissu Makeup website are still appearing in Spanish and creating inconsistency, and may confuse English speakers. 
 
 **Replication Steps:**  
 1. Navigate to https://www.bissu1.com
@@ -135,7 +136,7 @@ Some UI elements on the english version of the Bissu Makeup website are still ap
 
 
 **Expected Behavior:**  
-All UI elements should have been translated correctly to english
+All UI elements should have been translated correctly into English
 
 **Actual Behavior:**  
 Spanish text is sprinkled around the website
@@ -145,7 +146,7 @@ Spanish text is sprinkled around the website
 - Device: Windows 11 Lenovo
 - Browser: Chrome 142.0
 
-**Category Type:** User Experince, User Interface
+**Category Type:** User Experience, User Interface
 
 **Priority Level:** Medium
 
@@ -175,7 +176,7 @@ The reading rewards section at the bottom displays a loading spinner that never 
 3. Observe the loading spinner
 
 **Expected Behavior:**  
-ReadingReward content should load properly, or an error message should appear 
+Reading Reward content should load properly, or an error message should appear. 
 
 **Actual Behavior:**  
 Spinner is constant and visible indefinitely, with no content loading properly. 
@@ -185,11 +186,11 @@ Spinner is constant and visible indefinitely, with no content loading properly.
 - Device: Windows 11 Lenovo
 - Browser: Chrome Chrome Application Version: 142.0.7444.171
 
-**Category Type:** User Experince, User Interface
+**Category Type:** User Experience, User Interface
 
 **Priority Level:** Medium
 
-**Who Is Affected:** Customers and users who are interested in reading rewards program
+**Who Is Affected:** Customers and users who are interested in reading the rewards program
 
 **Attachments:**  
 
@@ -203,19 +204,19 @@ https://github.com/user-attachments/assets/c0f2381f-9d55-4a6e-a76f-b51551431755
 <summary><strong>BUG-006 — [Penmen Online Store] Unlabeled home button</summary></strong>
 
 **Description:**  
-When the user navigates to the customer login, an unlabeled button is visible on the right of the user login field. Upon further examination, when the button is clicked on it will navigate users back to the homepage.
+When the user navigates to the customer login, an unlabeled button is visible on the right of the user login field. Upon further examination, when the button is clicked on, it will navigate users back to the homepage.
 
 **Replication Steps:**  
 1. Navigate to [SNHU Retail - Home](https://penmenshop.merchorders.com/index.php)
 
-2. In the top left corner, click Groups dropdown 
+2. In the top left corner, click the Groups dropdown 
 
 3. Select Admin from the list 
 
-4. On the navigated login page, observe the unlabeled button.
+4. On the navigated login page, you can see the unlabeled button.
 
 **Expected Behavior:**  
-The clickable button should be properly labeled to ensure users are aware of the purpose of the button 
+The clickable button should be appropriately labeled to ensure users are aware of the purpose of the button. 
 
 **Actual Behavior:**  
 An unlabeled blue button appears on the login page. When clicked, it redirects users to the homepage without any label.
@@ -225,7 +226,7 @@ An unlabeled blue button appears on the login page. When clicked, it redirects u
 - Device: Windows 11 Lenovo
 - Browser: Chrome Chrome Application Version: 141.0.3537.57
 
-**Category Type:** User Experince, User Interface
+**Category Type:** User Experience, User Interface
 
 **Priority Level:** Low
 
@@ -260,7 +261,7 @@ When the user scrolls down to the Facebook icon link, it will redirect to a Face
 
 
 **Expected Behavior:**  
-By clicking on the social media icon it should redirect users to a public social media business page
+By clicking on the social media icon, it should redirect users to a public social media business page.
 
 **Actual Behavior:**  
 The Facebook page opens to an error reading “this content isn't available right now.” 
@@ -291,9 +292,9 @@ The Facebook page opens to an error reading “this content isn't available righ
 **Description:**  
 When navigating to the Locations section of the official Zulu Grille website, the addresses shown are the exact same ones with two different names.
 
-Thanksgiving point is on the top of the first “location”, and the  text is compressed with the same information as the  Lehi location
+Thanksgiving point is on the top of the first “location”, and the text is compressed with the same information as the  Lehi location.
 
-Lehi is shown with the correct information 
+Lehi is shown with the correct information. 
 
 **Replication Steps:**  
 1. Navigate to [Zulu | Home](https://www.zulugrille.com/)
@@ -308,7 +309,7 @@ Lehi is shown with the correct information
 
 
 **Expected Behavior:**  
-The website should only reflect open locations with no duplicates, so users are given correct contact and address information
+The website should only reflect open locations with no duplicates, so users are given correct contact and address information.
 
 **Actual Behavior:** 
 There is one duplicate location, and the website is missing one of the new locations(South Jordan).
@@ -325,7 +326,55 @@ There is one duplicate location, and the website is missing one of the new locat
 
 
 **Attachments:**  
-<img width="600" height="300" alt="jira bug 3  " src="https://github.com/user-attachments/assets/be5afa52-faf7-4af1-899a-75d9f4e3ca2c" />
+<img width="600" height="300" alt="jira bug 3  " src="https://github.com/user-attachments/assets/6f36beb8-ef66-4a74-8ba5-fccef136c223" />
+
+
+**Created By:** Jasmine Villarreal  
+</details>
+
+<details>
+
+<summary><strong>BUG-009 -[IronLung.com] Redirect buttons unusable</strong></summary>
+
+**Description:**  
+On the movie theater selection section of the Iron Lung movie page, the “Get Showtimes”  button is non-functional. When it is clicked, it does not redirect the user or open any external movie theater links as expected.
+
+
+**Replication Steps:**  
+1. Navigate to https://ironlung.com/ 
+
+2. On the top left hamburger menu, press “BUY TICKETS.” 
+
+3. Scroll down and select a movie theater from the list. 
+
+4. Press the “Select Theater” button
+
+
+**Expected Behavior:**  
+The user should be redirected to the selected movie theater with movie information and dates.
+
+**Actual Behavior:** 
+Pressing the “Find Showtimes” button does not redirect users to the movie theater; instead, the button is non-functional and does not have navigation or error messages.
+
+
+**Environment:**  
+- Device: Google Windows 11 Lenovo Laptop
+- Browser: Chrome  Version 143.0.3650.66 
+
+**Category Type:** 
+Backend, User Experience 
+
+**Priority Level:** Medium
+
+**Who Is Affected:**
+Customers and users who are interested in getting showtimes at local theaters
+
+
+**Attachments:**  
+
+
+https://github.com/user-attachments/assets/0785a424-bda4-4da1-a2a7-e37949fa1c53
+
 
 
 **Created By:** Jasmine Villarreal  
