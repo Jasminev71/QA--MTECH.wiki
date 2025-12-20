@@ -239,3 +239,94 @@ An unlabeled blue button appears on the login page. When clicked, it redirects u
 
 **Created By:** Jasmine Villarreal  
 </details>
+
+<details>
+
+<summary><strong>BUG-007 —[FlowersOnMain] Lehi Florist broken external link</strong></summary>
+
+**Description:**  
+When the user scrolls down to the Facebook icon link, it will redirect to a Facebook page, but it shows an error message. “This Content isn’t available right Now.”
+
+**Replication Steps:**  
+1. Navigate to website: https://www.flowersonmainutah.com/\
+
+2. Scroll down to the bottom of the page, where the social media icon groups are
+
+3. Click the Facebook icon
+
+4. Observe the resulting Facebook page. 
+
+
+
+
+**Expected Behavior:**  
+By clicking on the social media icon it should redirect users to a public social media business page
+
+**Actual Behavior:**  
+The Facebook page opens to an error reading “this content isn't available right now.” 
+
+
+**Environment:**  
+- Device: Google Windows 11 Lenovo Laptop
+- Browser: Chrome 141.0.3537.92 
+
+**Category Type:** Customers
+
+**Priority Level:** High
+
+**Who Is Affected:** Current and past Walmart associates  
+
+
+**Attachments:**  
+<img width="1086" height="671" alt="image-20251027-055233" src="https://github.com/user-attachments/assets/310f41d9-b9de-4a4f-93d4-bfd4a18cb007" />
+
+
+**Created By:** Jasmine Villarreal  
+</details>
+
+<details>
+
+<summary><strong>BUG-008 —[Zulu Grille] Duplicate Restaurants Location</strong></summary>
+
+**Description:**  
+When navigating to the Locations section of the official Zulu Grille website, the addresses shown are the exact same ones with two different names.
+
+Thanksgiving point is on the top of the first “location”, and the  text is compressed with the same information as the  Lehi location
+
+Lehi is shown with the correct information 
+
+**Replication Steps:**  
+1. Navigate to [Zulu | Home](https://www.zulugrille.com/)
+
+2. On the top right navigation bar, click on location
+
+3. Observer results
+
+4. Observe the resulting Facebook page. 
+
+
+
+
+**Expected Behavior:**  
+The website should only reflect open locations with no duplicates, so users are given correct contact and address information
+
+**Actual Behavior:** 
+There is one duplicate location, and the website is missing one of the new locations(South Jordan).
+
+
+**Environment:**  
+- Device: Google Windows 11 Lenovo Laptop
+- Browser: Chrome  142.0.3595.94
+
+**Category Type:** Customers
+
+**Priority Level:** Low
+**Who Is Affected:** Potential and Returning Customers
+
+
+**Attachments:**  
+<img width="600" height="300" alt="jira bug 3  " src="https://github.com/user-attachments/assets/be5afa52-faf7-4af1-899a-75d9f4e3ca2c" />
+
+
+**Created By:** Jasmine Villarreal  
+</details>
